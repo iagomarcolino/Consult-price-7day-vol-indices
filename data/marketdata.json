@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T03:29:26Z",
+  "generated_at_utc": "2026-12-11T20:00:59Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,15 +9,11 @@
     {
       "symbol": "^DJI",
       "name": "Dow Jones Industrial Average (DJIA)",
-      "price": 49148.589844,
-      "close_d1": 50735.171875,
-      "change_pts": -1586.582031,
-      "change_pct": -0.03127184,
+      "price": 49143.570312,
+      "close_d1": 49148.589844,
+      "change_pts": -5.019531,
+      "change_pct": -0.00010213,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 51257.320312
-        },
         {
           "date": "2026-12-03",
           "close": 51156.871094
@@ -41,26 +37,26 @@
         {
           "date": "2026-12-10",
           "close": 49148.589844
+        },
+        {
+          "date": "2026-12-11",
+          "close": 49143.570312
         }
       ],
-      "vol_annual": 0.13435374,
-      "vol_semiannual": 0.15045439,
-      "vol_quarterly": 0.17906753,
-      "vol_monthly": 0.22242754,
-      "vol_weekly": 0.26464467
+      "vol_annual": 0.13251077,
+      "vol_semiannual": 0.14981095,
+      "vol_quarterly": 0.17758218,
+      "vol_monthly": 0.21665077,
+      "vol_weekly": 0.2360647
     },
     {
       "symbol": "^NYA",
       "name": "NYSE Composite Index",
-      "price": 23149.501953,
-      "close_d1": 23819.490234,
-      "change_pts": -669.988281,
-      "change_pct": -0.02812773,
+      "price": 23115.861328,
+      "close_d1": 23149.5,
+      "change_pts": -33.638672,
+      "change_pct": -0.00145311,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 24048.539062
-        },
         {
           "date": "2026-12-03",
           "close": 24040.939453
@@ -83,27 +79,27 @@
         },
         {
           "date": "2026-12-10",
-          "close": 23149.501953
+          "close": 23149.5
+        },
+        {
+          "date": "2026-12-11",
+          "close": 23115.861328
         }
       ],
-      "vol_annual": 0.11695031,
-      "vol_semiannual": 0.12539804,
-      "vol_quarterly": 0.15659972,
-      "vol_monthly": 0.20181131,
-      "vol_weekly": 0.21941858
+      "vol_annual": 0.11586136,
+      "vol_semiannual": 0.12487335,
+      "vol_quarterly": 0.15529341,
+      "vol_monthly": 0.19630656,
+      "vol_weekly": 0.19761675
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite Index",
-      "price": 23334.339844,
-      "close_d1": 24063.380859,
-      "change_pts": -729.041016,
-      "change_pct": -0.0302967,
+      "price": 23599.226562,
+      "close_d1": 23334.339844,
+      "change_pts": 264.886719,
+      "change_pct": 0.0113518,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 24689.009766
-        },
         {
           "date": "2026-12-03",
           "close": 24773.019531
@@ -127,26 +123,26 @@
         {
           "date": "2026-12-10",
           "close": 23334.339844
+        },
+        {
+          "date": "2026-12-11",
+          "close": 23599.226562
         }
       ],
-      "vol_annual": 0.19856542,
-      "vol_semiannual": 0.24188976,
-      "vol_quarterly": 0.29068154,
-      "vol_monthly": 0.38678254,
-      "vol_weekly": 0.27841389
+      "vol_annual": 0.19581907,
+      "vol_semiannual": 0.24154876,
+      "vol_quarterly": 0.28954412,
+      "vol_monthly": 0.38106401,
+      "vol_weekly": 0.28074711
     },
     {
       "symbol": "^NDX",
       "name": "Nasdaq 100 (NDX)",
-      "price": 25980.117188,
-      "close_d1": 26852.439453,
-      "change_pts": -872.322266,
-      "change_pct": -0.03248577,
+      "price": 26324.152344,
+      "close_d1": 25980.119141,
+      "change_pts": 344.033203,
+      "change_pct": 0.01324217,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 27367.560547
-        },
         {
           "date": "2026-12-03",
           "close": 27610.990234
@@ -169,27 +165,27 @@
         },
         {
           "date": "2026-12-10",
-          "close": 25980.117188
+          "close": 25980.119141
+        },
+        {
+          "date": "2026-12-11",
+          "close": 26324.152344
         }
       ],
-      "vol_annual": 0.21180513,
-      "vol_semiannual": 0.27287647,
-      "vol_quarterly": 0.32268687,
-      "vol_monthly": 0.41600219,
-      "vol_weekly": 0.31489157
+      "vol_annual": 0.20969186,
+      "vol_semiannual": 0.27256721,
+      "vol_quarterly": 0.32151008,
+      "vol_monthly": 0.41035624,
+      "vol_weekly": 0.31359811
     },
     {
       "symbol": "^GSPTSE",
       "name": "S&P/TSX Composite Index",
-      "price": 34845.648438,
-      "close_d1": 35679.199219,
-      "change_pts": -833.550781,
-      "change_pct": -0.02336237,
+      "price": 34713.011719,
+      "close_d1": 34845.699219,
+      "change_pts": -132.6875,
+      "change_pct": -0.00380786,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 35408.101562
-        },
         {
           "date": "2026-12-03",
           "close": 35471.601562
@@ -212,26 +208,30 @@
         },
         {
           "date": "2026-12-10",
-          "close": 34845.648438
+          "close": 34845.699219
+        },
+        {
+          "date": "2026-12-11",
+          "close": 34713.011719
         }
       ],
-      "vol_annual": 0.13086409,
-      "vol_semiannual": 0.14071387,
-      "vol_quarterly": 0.17360711,
-      "vol_monthly": 0.20772783,
-      "vol_weekly": 0.21831114
+      "vol_annual": 0.13081812,
+      "vol_semiannual": 0.14021139,
+      "vol_quarterly": 0.17228553,
+      "vol_monthly": 0.20258404,
+      "vol_weekly": 0.18909326
     },
     {
       "symbol": "TX60.TS",
       "name": "S&P/TSX 60 Index",
-      "price": 2065.080078,
+      "price": 2056.75,
       "close_d1": null,
       "change_pts": null,
       "change_pct": null,
       "daily_7d": [
         {
-          "date": "2026-12-10",
-          "close": 2065.080078
+          "date": "2026-12-11",
+          "close": 2056.75
         }
       ],
       "vol_annual": null,
@@ -243,15 +243,11 @@
     {
       "symbol": "^FTSE",
       "name": "FTSE 100",
-      "price": 10877.299805,
-      "close_d1": 10978.200195,
-      "change_pts": -100.900391,
-      "change_pct": -0.00919098,
+      "price": 10790.919922,
+      "close_d1": 10877.299805,
+      "change_pts": -86.379883,
+      "change_pct": -0.0079413,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 10924.099609
-        },
         {
           "date": "2026-12-03",
           "close": 10926.5
@@ -275,26 +271,26 @@
         {
           "date": "2026-12-10",
           "close": 10877.299805
+        },
+        {
+          "date": "2026-12-11",
+          "close": 10790.919922
         }
       ],
-      "vol_annual": 0.10769719,
-      "vol_semiannual": 0.10754903,
-      "vol_quarterly": 0.12618331,
-      "vol_monthly": 0.14574776,
-      "vol_weekly": 0.07982685
+      "vol_annual": 0.10791486,
+      "vol_semiannual": 0.10777262,
+      "vol_quarterly": 0.12625794,
+      "vol_monthly": 0.14476071,
+      "vol_weekly": 0.08013294
     },
     {
       "symbol": "^FTMC",
       "name": "FTSE 250",
-      "price": 24324.699219,
-      "close_d1": 24548.0,
-      "change_pts": -223.300781,
-      "change_pct": -0.0090965,
+      "price": 24250.609375,
+      "close_d1": 24324.699219,
+      "change_pts": -74.089844,
+      "change_pct": -0.00304587,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 24259.599609
-        },
         {
           "date": "2026-12-03",
           "close": 24383.800781
@@ -318,26 +314,26 @@
         {
           "date": "2026-12-10",
           "close": 24324.699219
+        },
+        {
+          "date": "2026-12-11",
+          "close": 24250.609375
         }
       ],
-      "vol_annual": 0.12013,
-      "vol_semiannual": 0.11620811,
-      "vol_quarterly": 0.13070914,
-      "vol_monthly": 0.16122685,
-      "vol_weekly": 0.12969865
+      "vol_annual": 0.12015988,
+      "vol_semiannual": 0.11584392,
+      "vol_quarterly": 0.12982786,
+      "vol_monthly": 0.15727484,
+      "vol_weekly": 0.11282143
     },
     {
       "symbol": "^FCHI",
       "name": "CAC 40 (France)",
-      "price": 8260.80957,
-      "close_d1": 8375.780273,
-      "change_pts": -114.970703,
-      "change_pct": -0.01372657,
+      "price": 8230.290039,
+      "close_d1": 8260.80957,
+      "change_pts": -30.519531,
+      "change_pct": -0.0036945,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 8359.089844
-        },
         {
           "date": "2026-12-03",
           "close": 8365.589844
@@ -361,26 +357,26 @@
         {
           "date": "2026-12-10",
           "close": 8260.80957
+        },
+        {
+          "date": "2026-12-11",
+          "close": 8230.290039
         }
       ],
-      "vol_annual": 0.13608407,
-      "vol_semiannual": 0.12736899,
-      "vol_quarterly": 0.13984842,
-      "vol_monthly": 0.16140575,
-      "vol_weekly": 0.14320649
+      "vol_annual": 0.13545021,
+      "vol_semiannual": 0.12695519,
+      "vol_quarterly": 0.13895089,
+      "vol_monthly": 0.15768411,
+      "vol_weekly": 0.12426361
     },
     {
       "symbol": "^AEX",
       "name": "AEX (Netherlands)",
-      "price": 1108.780029,
-      "close_d1": 1121.459961,
-      "change_pts": -12.679932,
-      "change_pct": -0.01130663,
+      "price": 1101.969971,
+      "close_d1": 1108.780029,
+      "change_pts": -6.810059,
+      "change_pct": -0.00614194,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 1116.0
-        },
         {
           "date": "2026-12-03",
           "close": 1117.119995
@@ -404,26 +400,26 @@
         {
           "date": "2026-12-10",
           "close": 1108.780029
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1101.969971
         }
       ],
-      "vol_annual": 0.1268363,
-      "vol_semiannual": 0.11734493,
-      "vol_quarterly": 0.13782821,
-      "vol_monthly": 0.18886473,
-      "vol_weekly": 0.10369234
+      "vol_annual": 0.12665399,
+      "vol_semiannual": 0.11722028,
+      "vol_quarterly": 0.13730075,
+      "vol_monthly": 0.18482183,
+      "vol_weekly": 0.09419053
     },
     {
       "symbol": "^BFX",
       "name": "BEL 20 (Belgium)",
-      "price": 6190.529785,
-      "close_d1": 6283.569824,
-      "change_pts": -93.040039,
-      "change_pct": -0.01480688,
+      "price": 6169.200195,
+      "close_d1": 6190.529785,
+      "change_pts": -21.32959,
+      "change_pct": -0.00344552,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 6223.799805
-        },
         {
           "date": "2026-12-03",
           "close": 6253.609863
@@ -447,26 +443,26 @@
         {
           "date": "2026-12-10",
           "close": 6190.529785
+        },
+        {
+          "date": "2026-12-11",
+          "close": 6169.200195
         }
       ],
-      "vol_annual": 0.13206853,
-      "vol_semiannual": 0.1363286,
-      "vol_quarterly": 0.15981596,
-      "vol_monthly": 0.18305351,
-      "vol_weekly": 0.12470869
+      "vol_annual": 0.13178703,
+      "vol_semiannual": 0.13591105,
+      "vol_quarterly": 0.15880202,
+      "vol_monthly": 0.17897319,
+      "vol_weekly": 0.1080821
     },
     {
       "symbol": "^GDAXI",
       "name": "DAX 40 (Germany)",
-      "price": 25605.050781,
-      "close_d1": 25975.259766,
-      "change_pts": -370.208984,
-      "change_pct": -0.01425237,
+      "price": 25315.599609,
+      "close_d1": 25605.050781,
+      "change_pts": -289.451172,
+      "change_pct": -0.01130446,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 25801.240234
-        },
         {
           "date": "2026-12-03",
           "close": 25812.679688
@@ -490,26 +486,26 @@
         {
           "date": "2026-12-10",
           "close": 25605.050781
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25315.599609
         }
       ],
-      "vol_annual": 0.15553028,
-      "vol_semiannual": 0.14997193,
-      "vol_quarterly": 0.16988419,
-      "vol_monthly": 0.2016903,
-      "vol_weekly": 0.14848191
+      "vol_annual": 0.15578134,
+      "vol_semiannual": 0.15026152,
+      "vol_quarterly": 0.17007021,
+      "vol_monthly": 0.1991172,
+      "vol_weekly": 0.14156829
     },
     {
       "symbol": "^MDAXI",
       "name": "MDAX (Germany Mid Caps)",
-      "price": 30319.859375,
-      "close_d1": 30622.289062,
-      "change_pts": -302.429688,
-      "change_pct": -0.00987613,
+      "price": 30329.560547,
+      "close_d1": 30319.859375,
+      "change_pts": 9.701172,
+      "change_pct": 0.00031996,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 30311.769531
-        },
         {
           "date": "2026-12-03",
           "close": 30435.730469
@@ -533,26 +529,26 @@
         {
           "date": "2026-12-10",
           "close": 30319.859375
+        },
+        {
+          "date": "2026-12-11",
+          "close": 30329.560547
         }
       ],
-      "vol_annual": 0.17659122,
-      "vol_semiannual": 0.16270533,
-      "vol_quarterly": 0.17414059,
-      "vol_monthly": 0.20968469,
-      "vol_weekly": 0.19330316
+      "vol_annual": 0.17656912,
+      "vol_semiannual": 0.16205838,
+      "vol_quarterly": 0.17273701,
+      "vol_monthly": 0.20441761,
+      "vol_weekly": 0.16811264
     },
     {
       "symbol": "^SSMI",
       "name": "SMI - Swiss Market Index",
-      "price": 14918.219727,
-      "close_d1": 15129.19043,
-      "change_pts": -210.970703,
-      "change_pct": -0.01394461,
+      "price": 14868.780273,
+      "close_d1": 14918.219727,
+      "change_pts": -49.439453,
+      "change_pct": -0.00331403,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 15157.219727
-        },
         {
           "date": "2026-12-03",
           "close": 15129.049805
@@ -576,26 +572,26 @@
         {
           "date": "2026-12-10",
           "close": 14918.219727
+        },
+        {
+          "date": "2026-12-11",
+          "close": 14868.780273
         }
       ],
-      "vol_annual": 0.11710185,
-      "vol_semiannual": 0.11412776,
-      "vol_quarterly": 0.1217186,
-      "vol_monthly": 0.1256159,
-      "vol_weekly": 0.10422859
+      "vol_annual": 0.11707373,
+      "vol_semiannual": 0.11380839,
+      "vol_quarterly": 0.12107785,
+      "vol_monthly": 0.12275361,
+      "vol_weekly": 0.09051829
     },
     {
       "symbol": "^SSHI",
       "name": "SPI - Swiss Performance Index",
-      "price": 20944.650391,
-      "close_d1": 21238.789062,
-      "change_pts": -294.138672,
-      "change_pct": -0.01384913,
+      "price": 20883.199219,
+      "close_d1": 20944.650391,
+      "change_pts": -61.451172,
+      "change_pct": -0.00293398,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 21250.310547
-        },
         {
           "date": "2026-12-03",
           "close": 21221.949219
@@ -619,21 +615,25 @@
         {
           "date": "2026-12-10",
           "close": 20944.650391
+        },
+        {
+          "date": "2026-12-11",
+          "close": 20883.199219
         }
       ],
-      "vol_annual": 0.1092689,
-      "vol_semiannual": 0.10562817,
-      "vol_quarterly": 0.11480776,
-      "vol_monthly": 0.12181193,
-      "vol_weekly": 0.1058386
+      "vol_annual": 0.10927414,
+      "vol_semiannual": 0.10532286,
+      "vol_quarterly": 0.11417702,
+      "vol_monthly": 0.11894419,
+      "vol_weekly": 0.09195398
     },
     {
       "symbol": "^BSESN",
       "name": "SENSEX (India)",
-      "price": 83839.773438,
+      "price": 84623.56,
       "close_d1": 84512.453125,
-      "change_pts": -672.679688,
-      "change_pct": -0.00795953,
+      "change_pts": 111.106875,
+      "change_pct": 0.00131468,
       "daily_7d": [
         {
           "date": "2026-12-02",
@@ -664,7 +664,7 @@
           "close": 83839.773438
         }
       ],
-      "vol_annual": 0.13200622,
+      "vol_annual": 0.13214918,
       "vol_semiannual": 0.13392796,
       "vol_quarterly": 0.16126926,
       "vol_monthly": 0.15234749,
@@ -673,10 +673,10 @@
     {
       "symbol": "^NSEI",
       "name": "NIFTY 50 (India)",
-      "price": 25719.449219,
+      "price": 25921.8,
       "close_d1": 25963.349609,
-      "change_pts": -243.900391,
-      "change_pct": -0.00939403,
+      "change_pts": -41.549609,
+      "change_pct": -0.00160032,
       "daily_7d": [
         {
           "date": "2026-12-02",
@@ -707,7 +707,7 @@
           "close": 25719.449219
         }
       ],
-      "vol_annual": 0.13000192,
+      "vol_annual": 0.13012092,
       "vol_semiannual": 0.13091119,
       "vol_quarterly": 0.15882377,
       "vol_monthly": 0.1537029,
@@ -716,15 +716,11 @@
     {
       "symbol": "^BVSP",
       "name": "Ibovespa (IBOV)",
-      "price": 165566.0,
-      "close_d1": 168112.0,
-      "change_pts": -2546.0,
-      "change_pct": -0.01514467,
+      "price": 165989.8125,
+      "close_d1": 165566.0,
+      "change_pts": 423.8125,
+      "change_pct": 0.00255978,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 172625.0
-        },
         {
           "date": "2026-12-03",
           "close": 170703.0
@@ -748,26 +744,26 @@
         {
           "date": "2026-12-10",
           "close": 165566.0
+        },
+        {
+          "date": "2026-12-11",
+          "close": 165919.71875
         }
       ],
-      "vol_annual": 0.21871067,
-      "vol_semiannual": 0.31056374,
-      "vol_quarterly": 0.41353045,
-      "vol_monthly": 0.28533929,
-      "vol_weekly": 0.11469395
+      "vol_annual": 0.21871101,
+      "vol_semiannual": 0.30924865,
+      "vol_quarterly": 0.4098933,
+      "vol_monthly": 0.2775933,
+      "vol_weekly": 0.11872197
     },
     {
       "symbol": "^IBX50",
       "name": "IBrX 50",
-      "price": 28052.300781,
-      "close_d1": 28456.080078,
-      "change_pts": -403.779297,
-      "change_pct": -0.01418956,
+      "price": 28091.980469,
+      "close_d1": 28052.300781,
+      "change_pts": 39.679688,
+      "change_pct": 0.00141449,
       "daily_7d": [
-        {
-          "date": "2026-12-02",
-          "close": 29149.199219
-        },
         {
           "date": "2026-12-03",
           "close": 28837.109375
@@ -791,30 +787,26 @@
         {
           "date": "2026-12-10",
           "close": 28052.300781
+        },
+        {
+          "date": "2026-12-11",
+          "close": 28091.980469
         }
       ],
-      "vol_annual": 0.21485527,
-      "vol_semiannual": 0.3037927,
-      "vol_quarterly": 0.40367406,
-      "vol_monthly": 0.2840861,
-      "vol_weekly": 0.11362759
+      "vol_annual": 0.21484204,
+      "vol_semiannual": 0.30249778,
+      "vol_quarterly": 0.40010002,
+      "vol_monthly": 0.27625854,
+      "vol_weekly": 0.11346757
     },
     {
       "symbol": "BRAX11.SA",
       "name": "iShares IBrX-Índice Brasil (IBrX-100) ETF (proxy do IBrX 100)",
-      "price": 138.09,
-      "close_d1": 140.119995,
-      "change_pts": -2.029995,
-      "change_pct": -0.01448755,
+      "price": 138.449997,
+      "close_d1": 138.089996,
+      "change_pts": 0.360001,
+      "change_pct": 0.002607,
       "daily_7d": [
-        {
-          "date": "2026-12-01",
-          "close": 145.770004
-        },
-        {
-          "date": "2026-12-02",
-          "close": 144.100006
-        },
         {
           "date": "2026-12-03",
           "close": 142.550003
@@ -834,22 +826,34 @@
         {
           "date": "2026-12-09",
           "close": 140.139999
+        },
+        {
+          "date": "2026-12-10",
+          "close": 138.089996
+        },
+        {
+          "date": "2026-12-11",
+          "close": 138.449997
         }
       ],
-      "vol_annual": 0.21812019,
-      "vol_semiannual": 0.30786733,
-      "vol_quarterly": 0.40972942,
-      "vol_monthly": 0.28690868,
-      "vol_weekly": 0.08133641
+      "vol_annual": 0.21819549,
+      "vol_semiannual": 0.30602342,
+      "vol_quarterly": 0.40342854,
+      "vol_monthly": 0.27570053,
+      "vol_weekly": 0.11345422
     },
     {
       "symbol": "^N225",
       "name": "Nikkei 225",
-      "price": 57888.121094,
-      "close_d1": 59814.039062,
-      "change_pts": -1925.917969,
-      "change_pct": -0.03219843,
+      "price": 57564.61,
+      "close_d1": 59354.988281,
+      "change_pts": -1790.378281,
+      "change_pct": -0.03016391,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 60632.730469
+        },
         {
           "date": "2026-12-03",
           "close": 61609.898438
@@ -873,25 +877,21 @@
         {
           "date": "2026-12-10",
           "close": 59814.039062
-        },
-        {
-          "date": "2026-12-11",
-          "close": 57888.121094
         }
       ],
-      "vol_annual": 0.26196355,
-      "vol_semiannual": 0.30884393,
-      "vol_quarterly": 0.31888812,
-      "vol_monthly": 0.32103818,
-      "vol_weekly": 0.26075088
+      "vol_annual": 0.26084028,
+      "vol_semiannual": 0.30677806,
+      "vol_quarterly": 0.31452542,
+      "vol_monthly": 0.31107168,
+      "vol_weekly": 0.14510176
     },
     {
       "symbol": "1306.T",
       "name": "NEXT FUNDS TOPIX ETF (proxy do TOPIX)",
-      "price": 399.399994,
+      "price": 396.9,
       "close_d1": 406.600006,
-      "change_pts": -7.200012,
-      "change_pct": -0.01770785,
+      "change_pts": -9.700006,
+      "change_pct": -0.02385638,
       "daily_7d": [
         {
           "date": "2026-12-02",
@@ -918,24 +918,28 @@
           "close": 406.600006
         },
         {
-          "date": "2026-12-11",
-          "close": 399.399994
+          "date": "2026-12-10",
+          "close": 409.799988
         }
       ],
-      "vol_annual": 2.71652953,
-      "vol_semiannual": 0.21931593,
-      "vol_quarterly": 0.25136526,
-      "vol_monthly": 0.22689311,
-      "vol_weekly": 0.06789054
+      "vol_annual": 2.71291111,
+      "vol_semiannual": 0.21873116,
+      "vol_quarterly": 0.2496761,
+      "vol_monthly": 0.22353311,
+      "vol_weekly": 0.10739786
     },
     {
       "symbol": "^KS11",
       "name": "KOSPI (South Korea)",
-      "price": 5109.350098,
-      "close_d1": 5351.089844,
-      "change_pts": -241.739746,
-      "change_pct": -0.0451758,
+      "price": 5064.32,
+      "close_d1": 5260.879883,
+      "change_pts": -196.559883,
+      "change_pct": -0.03736255,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 5348.859863
+        },
         {
           "date": "2026-12-03",
           "close": 5518.27002
@@ -959,26 +963,26 @@
         {
           "date": "2026-12-10",
           "close": 5351.089844
-        },
-        {
-          "date": "2026-12-11",
-          "close": 5109.350098
         }
       ],
-      "vol_annual": 0.47530706,
-      "vol_semiannual": 0.64275163,
-      "vol_quarterly": 0.52784352,
-      "vol_monthly": 0.58069863,
-      "vol_weekly": 0.42460039
+      "vol_annual": 0.47431223,
+      "vol_semiannual": 0.64244725,
+      "vol_quarterly": 0.52443844,
+      "vol_monthly": 0.5726023,
+      "vol_weekly": 0.25069758
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ (South Korea)",
-      "price": 710.780029,
-      "close_d1": 733.780029,
-      "change_pts": -23.0,
-      "change_pct": -0.03134454,
+      "price": 707.88,
+      "close_d1": 724.630005,
+      "change_pts": -16.750005,
+      "change_pct": -0.02311525,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 732.200012
+        },
         {
           "date": "2026-12-03",
           "close": 756.130005
@@ -1002,26 +1006,26 @@
         {
           "date": "2026-12-10",
           "close": 733.780029
-        },
-        {
-          "date": "2026-12-11",
-          "close": 710.780029
         }
       ],
-      "vol_annual": 0.43352688,
-      "vol_semiannual": 0.55644938,
-      "vol_quarterly": 0.51543482,
-      "vol_monthly": 0.56746212,
-      "vol_weekly": 0.37321191
+      "vol_annual": 0.43331895,
+      "vol_semiannual": 0.55711473,
+      "vol_quarterly": 0.5161207,
+      "vol_monthly": 0.56918282,
+      "vol_weekly": 0.28349755
     },
     {
       "symbol": "000001.SS",
       "name": "SSE Composite Index (Shanghai)",
-      "price": 3609.634033,
-      "close_d1": 3652.708008,
-      "change_pts": -43.073975,
-      "change_pct": -0.01179234,
+      "price": 3629.098,
+      "close_d1": 3635.071045,
+      "change_pts": -5.973045,
+      "change_pct": -0.00164317,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 3667.754883
+        },
         {
           "date": "2026-12-03",
           "close": 3664.020996
@@ -1045,29 +1049,25 @@
         {
           "date": "2026-12-10",
           "close": 3652.708008
-        },
-        {
-          "date": "2026-12-11",
-          "close": 3609.634033
         }
       ],
-      "vol_annual": 0.13570044,
-      "vol_semiannual": 0.16287018,
-      "vol_quarterly": 0.15902726,
-      "vol_monthly": 0.19177592,
-      "vol_weekly": 0.13870856
+      "vol_annual": 0.1355325,
+      "vol_semiannual": 0.16277931,
+      "vol_quarterly": 0.15866045,
+      "vol_monthly": 0.1922212,
+      "vol_weekly": 0.11000006
     },
     {
       "symbol": "000300.SS",
       "name": "CSI 300 (Shanghai + Shenzhen)",
-      "price": 3958.281494,
+      "price": 3989.751221,
       "close_d1": null,
       "change_pts": null,
       "change_pct": null,
       "daily_7d": [
         {
           "date": "2026-12-11",
-          "close": 3958.281494
+          "close": 3989.751221
         }
       ],
       "vol_annual": null,
@@ -1079,11 +1079,15 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10560.568359,
-      "close_d1": 10795.099609,
-      "change_pts": -234.53125,
-      "change_pct": -0.02172571,
+      "price": 10684.357,
+      "close_d1": 10667.450195,
+      "change_pts": 16.906805,
+      "change_pct": 0.0015849,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 11062.429688
+        },
         {
           "date": "2026-12-03",
           "close": 11035.200195
@@ -1107,29 +1111,25 @@
         {
           "date": "2026-12-10",
           "close": 10795.099609
-        },
-        {
-          "date": "2026-12-11",
-          "close": 10559.610352
         }
       ],
-      "vol_annual": 0.24852845,
-      "vol_semiannual": 0.32498734,
-      "vol_quarterly": 0.31835807,
-      "vol_monthly": 0.3808532,
-      "vol_weekly": 0.25378552
+      "vol_annual": 0.24820958,
+      "vol_semiannual": 0.32520567,
+      "vol_quarterly": 0.3186461,
+      "vol_monthly": 0.38407936,
+      "vol_weekly": 0.21536056
     },
     {
       "symbol": "399006.SZ",
       "name": "ChiNext Index (Shenzhen)",
-      "price": 2276.757324,
+      "price": 2316.95752,
       "close_d1": null,
       "change_pts": null,
       "change_pct": null,
       "daily_7d": [
         {
           "date": "2026-12-11",
-          "close": 2276.252197
+          "close": 2316.95752
         }
       ],
       "vol_annual": null,
@@ -1141,11 +1141,15 @@
     {
       "symbol": "^HSI",
       "name": "Hang Seng Index (HK50)",
-      "price": 22061.380859,
-      "close_d1": 22424.429688,
-      "change_pts": -363.048828,
-      "change_pct": -0.01618988,
+      "price": 22227.41,
+      "close_d1": 22443.289062,
+      "change_pts": -215.879063,
+      "change_pct": -0.00961887,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 22663.349609
+        },
         {
           "date": "2026-12-03",
           "close": 22536.619141
@@ -1169,25 +1173,21 @@
         {
           "date": "2026-12-10",
           "close": 22424.429688
-        },
-        {
-          "date": "2026-12-11",
-          "close": 22061.380859
         }
       ],
-      "vol_annual": 0.18082094,
-      "vol_semiannual": 0.1755964,
-      "vol_quarterly": 0.17868542,
-      "vol_monthly": 0.17095841,
-      "vol_weekly": 0.15172225
+      "vol_annual": 0.18057929,
+      "vol_semiannual": 0.17476163,
+      "vol_quarterly": 0.17737779,
+      "vol_monthly": 0.16929247,
+      "vol_weekly": 0.09416743
     },
     {
       "symbol": "^AXJO",
       "name": "S&P/ASX 200",
-      "price": 8884.400391,
+      "price": 8874.799805,
       "close_d1": 9096.5,
-      "change_pts": -212.099609,
-      "change_pct": -0.02331662,
+      "change_pts": -221.700195,
+      "change_pct": -0.02437203,
       "daily_7d": [
         {
           "date": "2026-12-03",
@@ -1215,23 +1215,27 @@
         },
         {
           "date": "2026-12-11",
-          "close": 8884.400391
+          "close": 8874.799805
         }
       ],
-      "vol_annual": 0.11695666,
-      "vol_semiannual": 0.11306884,
-      "vol_quarterly": 0.12990571,
-      "vol_monthly": 0.1634804,
-      "vol_weekly": 0.15996746
+      "vol_annual": 0.11710041,
+      "vol_semiannual": 0.11353258,
+      "vol_quarterly": 0.13073215,
+      "vol_monthly": 0.16536298,
+      "vol_weekly": 0.16740538
     },
     {
       "symbol": "^STI",
       "name": "Straits Times Index (Singapore)",
-      "price": 4786.509766,
-      "close_d1": 4909.140137,
-      "change_pts": -122.630371,
-      "change_pct": -0.02498001,
+      "price": 4777.29,
+      "close_d1": 4906.180176,
+      "change_pts": -128.890176,
+      "change_pct": -0.02627098,
       "daily_7d": [
+        {
+          "date": "2026-12-02",
+          "close": 4972.75
+        },
         {
           "date": "2026-12-03",
           "close": 5014.839844
@@ -1255,17 +1259,13 @@
         {
           "date": "2026-12-10",
           "close": 4909.140137
-        },
-        {
-          "date": "2026-12-11",
-          "close": 4786.399902
         }
       ],
-      "vol_annual": 0.1098737,
-      "vol_semiannual": 0.1252132,
-      "vol_quarterly": 0.13456681,
-      "vol_monthly": 0.14201983,
-      "vol_weekly": 0.1693988
+      "vol_annual": 0.1080402,
+      "vol_semiannual": 0.12060986,
+      "vol_quarterly": 0.12743365,
+      "vol_monthly": 0.12372819,
+      "vol_weekly": 0.10260113
     }
   ]
 }
