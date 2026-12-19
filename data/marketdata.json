@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T23:23:25Z",
+  "generated_at_utc": "2026-12-19T02:28:06Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -243,11 +243,15 @@
     {
       "symbol": "^FTSE",
       "name": "FTSE 100",
-      "price": 10684.839844,
-      "close_d1": 10596.299805,
-      "change_pts": 88.540039,
-      "change_pct": 0.00835575,
+      "price": 10684.84,
+      "close_d1": 10496.599609,
+      "change_pts": 188.240391,
+      "change_pct": 0.01793346,
       "daily_7d": [
+        {
+          "date": "2026-12-09",
+          "close": 10978.200195
+        },
         {
           "date": "2026-12-10",
           "close": 10877.299805
@@ -271,26 +275,26 @@
         {
           "date": "2026-12-17",
           "close": 10596.299805
-        },
-        {
-          "date": "2026-12-18",
-          "close": 10684.839844
         }
       ],
-      "vol_annual": 0.10887658,
-      "vol_semiannual": 0.11125196,
-      "vol_quarterly": 0.12712092,
-      "vol_monthly": 0.13880479,
-      "vol_weekly": 0.16997743
+      "vol_annual": 0.10883753,
+      "vol_semiannual": 0.111082,
+      "vol_quarterly": 0.12701005,
+      "vol_monthly": 0.13979893,
+      "vol_weekly": 0.16550295
     },
     {
       "symbol": "^FTMC",
       "name": "FTSE 250",
-      "price": 24377.730469,
-      "close_d1": 24184.699219,
-      "change_pts": 193.03125,
-      "change_pct": 0.00798154,
+      "price": 24377.73,
+      "close_d1": 23940.800781,
+      "change_pts": 436.929219,
+      "change_pct": 0.0182504,
       "daily_7d": [
+        {
+          "date": "2026-12-09",
+          "close": 24548.0
+        },
         {
           "date": "2026-12-10",
           "close": 24324.699219
@@ -314,17 +318,13 @@
         {
           "date": "2026-12-17",
           "close": 24184.699219
-        },
-        {
-          "date": "2026-12-18",
-          "close": 24377.730469
         }
       ],
-      "vol_annual": 0.12020073,
-      "vol_semiannual": 0.11586603,
-      "vol_quarterly": 0.12714589,
-      "vol_monthly": 0.15863287,
-      "vol_weekly": 0.12369378
+      "vol_annual": 0.12020347,
+      "vol_semiannual": 0.11584868,
+      "vol_quarterly": 0.12711927,
+      "vol_monthly": 0.16027287,
+      "vol_weekly": 0.1240773
     },
     {
       "symbol": "^FCHI",
@@ -802,16 +802,45 @@
     {
       "symbol": "BRAX11.SA",
       "name": "iShares IBrX-Índice Brasil (IBrX-100) ETF (proxy do IBrX 100)",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 137.559998,
+      "close_d1": 137.770004,
+      "change_pts": -0.210007,
+      "change_pct": -0.00152433,
+      "daily_7d": [
+        {
+          "date": "2026-12-10",
+          "close": 138.089996
+        },
+        {
+          "date": "2026-12-11",
+          "close": 137.960007
+        },
+        {
+          "date": "2026-12-14",
+          "close": 136.580002
+        },
+        {
+          "date": "2026-12-15",
+          "close": 135.660004
+        },
+        {
+          "date": "2026-12-16",
+          "close": 136.289993
+        },
+        {
+          "date": "2026-12-17",
+          "close": 137.770004
+        },
+        {
+          "date": "2026-12-18",
+          "close": 137.559998
+        }
+      ],
+      "vol_annual": 0.21808758,
+      "vol_semiannual": 0.30617984,
+      "vol_quarterly": 0.4043525,
+      "vol_monthly": 0.26525983,
+      "vol_weekly": 0.13411667
     },
     {
       "symbol": "^N225",
