@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T10:50:29Z",
+  "generated_at_utc": "2026-12-20T15:57:32Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -888,16 +888,45 @@
     {
       "symbol": "1306.T",
       "name": "NEXT FUNDS TOPIX ETF (proxy do TOPIX)",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 404.299988,
+      "close_d1": 400.700012,
+      "change_pts": 3.599976,
+      "change_pct": 0.00898422,
+      "daily_7d": [
+        {
+          "date": "2026-12-10",
+          "close": 409.799988
+        },
+        {
+          "date": "2026-12-11",
+          "close": 396.899994
+        },
+        {
+          "date": "2026-12-14",
+          "close": 401.399994
+        },
+        {
+          "date": "2026-12-15",
+          "close": 398.399994
+        },
+        {
+          "date": "2026-12-16",
+          "close": 393.899994
+        },
+        {
+          "date": "2026-12-17",
+          "close": 400.700012
+        },
+        {
+          "date": "2026-12-18",
+          "close": 404.299988
+        }
+      ],
+      "vol_annual": 2.70584664,
+      "vol_semiannual": 0.22063675,
+      "vol_quarterly": 0.25702572,
+      "vol_monthly": 0.25676121,
+      "vol_weekly": 0.19717742
     },
     {
       "symbol": "^KS11",
