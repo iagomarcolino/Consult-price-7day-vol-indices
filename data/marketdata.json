@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T19:53:25Z",
+  "generated_at_utc": "2026-12-20T23:07:18Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -1079,45 +1079,16 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10722.549805,
-      "close_d1": 10813.230469,
-      "change_pts": -90.680664,
-      "change_pct": -0.00838608,
-      "daily_7d": [
-        {
-          "date": "2026-12-10",
-          "close": 10795.099609
-        },
-        {
-          "date": "2026-12-11",
-          "close": 10684.360352
-        },
-        {
-          "date": "2026-12-14",
-          "close": 10748.879883
-        },
-        {
-          "date": "2026-12-15",
-          "close": 10771.870117
-        },
-        {
-          "date": "2026-12-16",
-          "close": 10806.19043
-        },
-        {
-          "date": "2026-12-17",
-          "close": 10813.230469
-        },
-        {
-          "date": "2026-12-18",
-          "close": 10722.549805
-        }
-      ],
-      "vol_annual": 0.24801616,
-      "vol_semiannual": 0.31665996,
-      "vol_quarterly": 0.31190702,
-      "vol_monthly": 0.35926639,
-      "vol_weekly": 0.08685022
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "399006.SZ",
@@ -1184,10 +1155,10 @@
     {
       "symbol": "^AXJO",
       "name": "S&P/ASX 200",
-      "price": 8788.299805,
+      "price": 8788.3,
       "close_d1": 8724.400391,
-      "change_pts": 63.899414,
-      "change_pct": 0.00732422,
+      "change_pts": 63.899609,
+      "change_pct": 0.00732424,
       "daily_7d": [
         {
           "date": "2026-12-10",
@@ -1218,7 +1189,7 @@
           "close": 8788.299805
         }
       ],
-      "vol_annual": 0.11760948,
+      "vol_annual": 0.11775365,
       "vol_semiannual": 0.11431626,
       "vol_quarterly": 0.13403093,
       "vol_monthly": 0.15484956,
