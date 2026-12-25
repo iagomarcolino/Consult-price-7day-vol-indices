@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T14:39:55Z",
+  "generated_at_utc": "2026-12-25T20:11:32Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -845,11 +845,15 @@
     {
       "symbol": "^N225",
       "name": "Nikkei 225",
-      "price": 60245.039062,
-      "close_d1": 60615.390625,
-      "change_pts": -370.351562,
-      "change_pct": -0.00610986,
+      "price": 60245.04,
+      "close_d1": 60196.628906,
+      "change_pts": 48.411094,
+      "change_pct": 0.00080422,
       "daily_7d": [
+        {
+          "date": "2026-12-16",
+          "close": 58033.109375
+        },
         {
           "date": "2026-12-17",
           "close": 59765.960938
@@ -873,26 +877,26 @@
         {
           "date": "2026-12-24",
           "close": 60615.390625
-        },
-        {
-          "date": "2026-12-25",
-          "close": 60245.039062
         }
       ],
-      "vol_annual": 0.26289919,
-      "vol_semiannual": 0.29574097,
-      "vol_quarterly": 0.32148932,
-      "vol_monthly": 0.26666262,
-      "vol_weekly": 0.1875992
+      "vol_annual": 0.26318381,
+      "vol_semiannual": 0.29700438,
+      "vol_quarterly": 0.32424897,
+      "vol_monthly": 0.27180976,
+      "vol_weekly": 0.20958976
     },
     {
       "symbol": "1306.T",
       "name": "NEXT FUNDS TOPIX ETF (proxy do TOPIX)",
-      "price": 411.200012,
-      "close_d1": 412.899994,
-      "change_pts": -1.699982,
-      "change_pct": -0.00411718,
+      "price": 411.2,
+      "close_d1": 409.5,
+      "change_pts": 1.7,
+      "change_pct": 0.0041514,
       "daily_7d": [
+        {
+          "date": "2026-12-15",
+          "close": 398.399994
+        },
         {
           "date": "2026-12-16",
           "close": 393.899994
@@ -916,17 +920,13 @@
         {
           "date": "2026-12-24",
           "close": 412.899994
-        },
-        {
-          "date": "2026-12-25",
-          "close": 411.200012
         }
       ],
-      "vol_annual": 2.70944015,
-      "vol_semiannual": 0.22210298,
-      "vol_quarterly": 0.25600398,
-      "vol_monthly": 0.21097497,
-      "vol_weekly": 0.12771108
+      "vol_annual": 2.7130475,
+      "vol_semiannual": 0.22307873,
+      "vol_quarterly": 0.25834166,
+      "vol_monthly": 0.21609085,
+      "vol_weekly": 0.16930425
     },
     {
       "symbol": "^KS11",
@@ -1017,11 +1017,15 @@
     {
       "symbol": "000001.SS",
       "name": "SSE Composite Index (Shanghai)",
-      "price": 3557.736572,
-      "close_d1": 3583.724121,
-      "change_pts": -25.987549,
-      "change_pct": -0.00725155,
+      "price": 3557.737,
+      "close_d1": 3578.626953,
+      "change_pts": -20.889953,
+      "change_pct": -0.00583742,
       "daily_7d": [
+        {
+          "date": "2026-12-16",
+          "close": 3622.138916
+        },
         {
           "date": "2026-12-17",
           "close": 3616.041992
@@ -1045,17 +1049,13 @@
         {
           "date": "2026-12-24",
           "close": 3583.724121
-        },
-        {
-          "date": "2026-12-25",
-          "close": 3557.736572
         }
       ],
-      "vol_annual": 0.13542517,
-      "vol_semiannual": 0.15303548,
-      "vol_quarterly": 0.15010859,
-      "vol_monthly": 0.16735903,
-      "vol_weekly": 0.06990496
+      "vol_annual": 0.13547091,
+      "vol_semiannual": 0.15339841,
+      "vol_quarterly": 0.15088915,
+      "vol_monthly": 0.16884001,
+      "vol_weekly": 0.07057936
     },
     {
       "symbol": "000300.SS",
@@ -1079,11 +1079,15 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10310.052734,
-      "close_d1": 10478.05957,
-      "change_pts": -168.006836,
-      "change_pct": -0.01603416,
+      "price": 10310.053,
+      "close_d1": 10437.290039,
+      "change_pts": -127.237039,
+      "change_pct": -0.01219062,
       "daily_7d": [
+        {
+          "date": "2026-12-16",
+          "close": 10806.19043
+        },
         {
           "date": "2026-12-17",
           "close": 10813.230469
@@ -1107,17 +1111,13 @@
         {
           "date": "2026-12-24",
           "close": 10478.05957
-        },
-        {
-          "date": "2026-12-25",
-          "close": 10310.052734
         }
       ],
-      "vol_annual": 0.24888744,
-      "vol_semiannual": 0.30895801,
-      "vol_quarterly": 0.30921359,
-      "vol_monthly": 0.33422022,
-      "vol_weekly": 0.22007323
+      "vol_annual": 0.24886917,
+      "vol_semiannual": 0.30967263,
+      "vol_quarterly": 0.31082384,
+      "vol_monthly": 0.33682772,
+      "vol_weekly": 0.23939743
     },
     {
       "symbol": "399006.SZ",
