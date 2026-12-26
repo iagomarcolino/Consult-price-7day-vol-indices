@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T00:01:16Z",
+  "generated_at_utc": "2026-12-26T05:53:34Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -845,15 +845,11 @@
     {
       "symbol": "^N225",
       "name": "Nikkei 225",
-      "price": 60245.04,
-      "close_d1": 60196.628906,
-      "change_pts": 48.411094,
-      "change_pct": 0.00080422,
+      "price": 60245.039062,
+      "close_d1": 60615.390625,
+      "change_pts": -370.351562,
+      "change_pct": -0.00610986,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 58033.109375
-        },
         {
           "date": "2026-12-17",
           "close": 59765.960938
@@ -877,13 +873,17 @@
         {
           "date": "2026-12-24",
           "close": 60615.390625
+        },
+        {
+          "date": "2026-12-25",
+          "close": 60245.039062
         }
       ],
-      "vol_annual": 0.26318381,
-      "vol_semiannual": 0.29700438,
-      "vol_quarterly": 0.32424897,
-      "vol_monthly": 0.27180976,
-      "vol_weekly": 0.20958976
+      "vol_annual": 0.26289919,
+      "vol_semiannual": 0.29574097,
+      "vol_quarterly": 0.32148932,
+      "vol_monthly": 0.26666262,
+      "vol_weekly": 0.1875992
     },
     {
       "symbol": "1306.T",
@@ -1017,15 +1017,11 @@
     {
       "symbol": "000001.SS",
       "name": "SSE Composite Index (Shanghai)",
-      "price": 3557.737,
-      "close_d1": 3578.626953,
-      "change_pts": -20.889953,
-      "change_pct": -0.00583742,
+      "price": 3557.737061,
+      "close_d1": 3583.724121,
+      "change_pts": -25.987061,
+      "change_pct": -0.00725141,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 3622.138916
-        },
         {
           "date": "2026-12-17",
           "close": 3616.041992
@@ -1049,13 +1045,17 @@
         {
           "date": "2026-12-24",
           "close": 3583.724121
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3557.737061
         }
       ],
-      "vol_annual": 0.13547091,
-      "vol_semiannual": 0.15339841,
-      "vol_quarterly": 0.15088915,
-      "vol_monthly": 0.16884001,
-      "vol_weekly": 0.07057936
+      "vol_annual": 0.13542516,
+      "vol_semiannual": 0.15303547,
+      "vol_quarterly": 0.15010856,
+      "vol_monthly": 0.16735895,
+      "vol_weekly": 0.06990449
     },
     {
       "symbol": "000300.SS",
@@ -1079,15 +1079,11 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10310.053,
-      "close_d1": 10437.290039,
-      "change_pts": -127.237039,
-      "change_pct": -0.01219062,
+      "price": 10310.049805,
+      "close_d1": 10478.05957,
+      "change_pts": -168.009766,
+      "change_pct": -0.01603444,
       "daily_7d": [
-        {
-          "date": "2026-12-16",
-          "close": 10806.19043
-        },
         {
           "date": "2026-12-17",
           "close": 10813.230469
@@ -1111,13 +1107,17 @@
         {
           "date": "2026-12-24",
           "close": 10478.05957
+        },
+        {
+          "date": "2026-12-25",
+          "close": 10310.049805
         }
       ],
-      "vol_annual": 0.24886917,
-      "vol_semiannual": 0.30967263,
-      "vol_quarterly": 0.31082384,
-      "vol_monthly": 0.33682772,
-      "vol_weekly": 0.23939743
+      "vol_annual": 0.24888745,
+      "vol_semiannual": 0.30895803,
+      "vol_quarterly": 0.30921364,
+      "vol_monthly": 0.3342204,
+      "vol_weekly": 0.2200739
     },
     {
       "symbol": "399006.SZ",
