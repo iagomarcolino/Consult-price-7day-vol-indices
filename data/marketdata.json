@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T17:51:03Z",
+  "generated_at_utc": "2026-12-26T21:28:06Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -587,16 +587,45 @@
     {
       "symbol": "^SSHI",
       "name": "SPI - Swiss Performance Index",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 21228.25,
+      "close_d1": 21027.080078,
+      "change_pts": 201.169922,
+      "change_pct": 0.00956718,
+      "daily_7d": [
+        {
+          "date": "2026-12-15",
+          "close": 20750.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 20603.140625
+        },
+        {
+          "date": "2026-12-17",
+          "close": 20669.810547
+        },
+        {
+          "date": "2026-12-18",
+          "close": 20865.439453
+        },
+        {
+          "date": "2026-12-21",
+          "close": 20881.320312
+        },
+        {
+          "date": "2026-12-22",
+          "close": 21027.080078
+        },
+        {
+          "date": "2026-12-23",
+          "close": 21228.25
+        }
+      ],
+      "vol_annual": 0.10942819,
+      "vol_semiannual": 0.10397893,
+      "vol_quarterly": 0.1153317,
+      "vol_monthly": 0.09932788,
+      "vol_weekly": 0.07149914
     },
     {
       "symbol": "^BSESN",
