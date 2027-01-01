@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:46:19Z",
+  "generated_at_utc": "2027-01-01T03:32:57Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -243,45 +243,16 @@
     {
       "symbol": "^FTSE",
       "name": "FTSE 100",
-      "price": 10960.290039,
-      "close_d1": 10948.599609,
-      "change_pts": 11.69043,
-      "change_pct": 0.00106776,
-      "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 10753.5
-        },
-        {
-          "date": "2026-12-22",
-          "close": 10802.299805
-        },
-        {
-          "date": "2026-12-23",
-          "close": 10907.400391
-        },
-        {
-          "date": "2026-12-24",
-          "close": 10938.0
-        },
-        {
-          "date": "2026-12-29",
-          "close": 10945.5
-        },
-        {
-          "date": "2026-12-30",
-          "close": 10948.599609
-        },
-        {
-          "date": "2026-12-31",
-          "close": 10960.290039
-        }
-      ],
-      "vol_annual": 0.10917972,
-      "vol_semiannual": 0.10852988,
-      "vol_quarterly": 0.12681292,
-      "vol_monthly": 0.1104377,
-      "vol_weekly": 0.00880083
+      "price": null,
+      "close_d1": null,
+      "change_pts": null,
+      "change_pct": null,
+      "daily_7d": [],
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "^FTMC",
@@ -630,15 +601,11 @@
     {
       "symbol": "^BSESN",
       "name": "SENSEX (India)",
-      "price": 82115.24,
-      "close_d1": 82181.976562,
-      "change_pts": -66.736562,
-      "change_pct": -0.00081206,
+      "price": 82249.1875,
+      "close_d1": 81546.421875,
+      "change_pts": 702.765625,
+      "change_pct": 0.00861798,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 83277.820312
-        },
         {
           "date": "2026-12-22",
           "close": 82831.5625
@@ -662,26 +629,26 @@
         {
           "date": "2026-12-30",
           "close": 81546.421875
+        },
+        {
+          "date": "2026-12-31",
+          "close": 82249.1875
         }
       ],
-      "vol_annual": 0.1277603,
-      "vol_semiannual": 0.12965709,
-      "vol_quarterly": 0.15699921,
-      "vol_monthly": 0.09002388,
-      "vol_weekly": 0.04119634
+      "vol_annual": 0.1277848,
+      "vol_semiannual": 0.12966284,
+      "vol_quarterly": 0.15624325,
+      "vol_monthly": 0.0950649,
+      "vol_weekly": 0.13613575
     },
     {
       "symbol": "^NSEI",
       "name": "NIFTY 50 (India)",
-      "price": 25309.9,
-      "close_d1": 25274.849609,
-      "change_pts": 35.050391,
-      "change_pct": 0.00138677,
+      "price": 25309.900391,
+      "close_d1": 25078.650391,
+      "change_pts": 231.25,
+      "change_pct": 0.00922099,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 25562.550781
-        },
         {
           "date": "2026-12-22",
           "close": 25465.199219
@@ -705,13 +672,17 @@
         {
           "date": "2026-12-30",
           "close": 25078.650391
+        },
+        {
+          "date": "2026-12-31",
+          "close": 25309.900391
         }
       ],
-      "vol_annual": 0.12539853,
-      "vol_semiannual": 0.12681235,
-      "vol_quarterly": 0.1538425,
-      "vol_monthly": 0.08749492,
-      "vol_weekly": 0.03616367
+      "vol_annual": 0.12545615,
+      "vol_semiannual": 0.12694734,
+      "vol_quarterly": 0.15330639,
+      "vol_monthly": 0.09355694,
+      "vol_weekly": 0.14308751
     },
     {
       "symbol": "^BVSP",
@@ -1017,15 +988,11 @@
     {
       "symbol": "000001.SS",
       "name": "SSE Composite Index (Shanghai)",
-      "price": 3610.972,
-      "close_d1": 3562.501953,
-      "change_pts": 48.470047,
-      "change_pct": 0.01360562,
+      "price": 3610.971924,
+      "close_d1": 3583.569092,
+      "change_pts": 27.402832,
+      "change_pct": 0.0076468,
       "daily_7d": [
-        {
-          "date": "2026-12-22",
-          "close": 3603.056885
-        },
         {
           "date": "2026-12-23",
           "close": 3578.626953
@@ -1049,13 +1016,17 @@
         {
           "date": "2026-12-30",
           "close": 3583.569092
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3610.971924
         }
       ],
-      "vol_annual": 0.13524887,
-      "vol_semiannual": 0.15281389,
-      "vol_quarterly": 0.14815149,
-      "vol_monthly": 0.08348635,
-      "vol_weekly": 0.08942529
+      "vol_annual": 0.13521257,
+      "vol_semiannual": 0.15264022,
+      "vol_quarterly": 0.14796003,
+      "vol_monthly": 0.08686925,
+      "vol_weekly": 0.09450217
     },
     {
       "symbol": "000300.SS",
@@ -1079,15 +1050,11 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10497.769,
-      "close_d1": 10317.80957,
-      "change_pts": 179.95943,
-      "change_pct": 0.01744163,
+      "price": 10497.769531,
+      "close_d1": 10324.179688,
+      "change_pts": 173.589844,
+      "change_pct": 0.01681391,
       "daily_7d": [
-        {
-          "date": "2026-12-22",
-          "close": 10621.370117
-        },
         {
           "date": "2026-12-23",
           "close": 10437.290039
@@ -1111,13 +1078,17 @@
         {
           "date": "2026-12-30",
           "close": 10324.179688
+        },
+        {
+          "date": "2026-12-31",
+          "close": 10497.769531
         }
       ],
-      "vol_annual": 0.2484614,
-      "vol_semiannual": 0.30869528,
-      "vol_quarterly": 0.30433422,
-      "vol_monthly": 0.18637159,
-      "vol_weekly": 0.14079972
+      "vol_annual": 0.24850694,
+      "vol_semiannual": 0.30867182,
+      "vol_quarterly": 0.30453691,
+      "vol_monthly": 0.19457391,
+      "vol_weekly": 0.18917465
     },
     {
       "symbol": "399006.SZ",
@@ -1141,15 +1112,11 @@
     {
       "symbol": "^HSI",
       "name": "Hang Seng Index (HK50)",
-      "price": 22773.48,
-      "close_d1": 22496.089844,
-      "change_pts": 277.390156,
-      "change_pct": 0.01233059,
+      "price": 22773.480469,
+      "close_d1": 22723.810547,
+      "change_pts": 49.669922,
+      "change_pct": 0.00218581,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 22214.800781
-        },
         {
           "date": "2026-12-22",
           "close": 22230.679688
@@ -1173,13 +1140,17 @@
         {
           "date": "2026-12-30",
           "close": 22723.810547
+        },
+        {
+          "date": "2026-12-31",
+          "close": 22773.480469
         }
       ],
-      "vol_annual": 0.17811334,
-      "vol_semiannual": 0.16355287,
-      "vol_quarterly": 0.18163883,
-      "vol_monthly": 0.12583797,
-      "vol_weekly": 0.05676051
+      "vol_annual": 0.17789059,
+      "vol_semiannual": 0.1628972,
+      "vol_quarterly": 0.18015168,
+      "vol_monthly": 0.12237884,
+      "vol_weekly": 0.06343665
     },
     {
       "symbol": "^AXJO",
@@ -1227,15 +1198,11 @@
     {
       "symbol": "^STI",
       "name": "Straits Times Index (Singapore)",
-      "price": 4846.56,
-      "close_d1": 4889.529785,
-      "change_pts": -42.969785,
-      "change_pct": -0.00878812,
+      "price": 4846.560059,
+      "close_d1": 4858.02002,
+      "change_pts": -11.459961,
+      "change_pct": -0.00235898,
       "daily_7d": [
-        {
-          "date": "2026-12-21",
-          "close": 4774.390137
-        },
         {
           "date": "2026-12-22",
           "close": 4784.02002
@@ -1259,13 +1226,17 @@
         {
           "date": "2026-12-30",
           "close": 4858.02002
+        },
+        {
+          "date": "2026-12-31",
+          "close": 4846.560059
         }
       ],
-      "vol_annual": 0.11277696,
-      "vol_semiannual": 0.13059468,
-      "vol_quarterly": 0.15001075,
-      "vol_monthly": 0.16941262,
-      "vol_weekly": 0.2151644
+      "vol_annual": 0.11265317,
+      "vol_semiannual": 0.13005859,
+      "vol_quarterly": 0.14871637,
+      "vol_monthly": 0.16468309,
+      "vol_weekly": 0.16022207
     }
   ]
 }
