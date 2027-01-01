@@ -1,0 +1,308 @@
+{
+  "assets": [
+    {
+      "id": "djia",
+      "symbol": "^DJI",
+      "name": "Dow Jones Industrial Average (DJIA)",
+      "displaySymbol": "DJIA",
+      "sector": "ny",
+      "sectorOrder": 1,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "nyse",
+      "symbol": "^NYA",
+      "name": "NYSE Composite Index",
+      "displaySymbol": "NYSE",
+      "sector": "ny",
+      "sectorOrder": 1,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "nasdaq",
+      "symbol": "^IXIC",
+      "name": "Nasdaq Composite",
+      "displaySymbol": "NASDAQ",
+      "sector": "chicago",
+      "sectorOrder": 2,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "ndx",
+      "symbol": "^NDX",
+      "name": "Nasdaq 100 (NDX)",
+      "displaySymbol": "NDX",
+      "sector": "chicago",
+      "sectorOrder": 2,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "tsx",
+      "symbol": "^GSPTSE",
+      "name": "S&P/TSX Composite Index",
+      "displaySymbol": "TSX",
+      "sector": "toronto",
+      "sectorOrder": 3,
+      "order": 1,
+      "decimals": 2
+    },
+
+    {
+      "id": "ftse100",
+      "symbol": "^FTSE",
+      "name": "FTSE 100",
+      "displaySymbol": "FTSE100",
+      "sector": "london",
+      "sectorOrder": 4,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "ftse250",
+      "symbol": "^FTMC",
+      "name": "FTSE 250",
+      "displaySymbol": "FTSE250",
+      "sector": "london",
+      "sectorOrder": 4,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "cac40",
+      "symbol": "^FCHI",
+      "name": "CAC 40 (França)",
+      "displaySymbol": "CAC40",
+      "sector": "euronext",
+      "sectorOrder": 5,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "aex",
+      "symbol": "^AEX",
+      "name": "AEX (Holanda)",
+      "displaySymbol": "AEX",
+      "sector": "euronext",
+      "sectorOrder": 5,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "bel20",
+      "symbol": "^BFX",
+      "name": "BEL 20 (Bélgica)",
+      "displaySymbol": "BEL20",
+      "sector": "euronext",
+      "sectorOrder": 5,
+      "order": 3,
+      "decimals": 2
+    },
+
+    {
+      "id": "dax",
+      "symbol": "^GDAXI",
+      "name": "DAX (DAX 40)",
+      "displaySymbol": "DAX",
+      "sector": "frankfurt",
+      "sectorOrder": 6,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "mdax",
+      "symbol": "^MDAXI",
+      "name": "MDAX",
+      "displaySymbol": "MDAX",
+      "sector": "frankfurt",
+      "sectorOrder": 6,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "smi",
+      "symbol": "^SSMI",
+      "name": "SMI (Swiss Market Index)",
+      "displaySymbol": "SMI",
+      "sector": "zurich",
+      "sectorOrder": 7,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "spi",
+      "symbol": "^SSHI",
+      "name": "SPI",
+      "displaySymbol": "SPI",
+      "sector": "zurich",
+      "sectorOrder": 7,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "sensex",
+      "symbol": "^BSESN",
+      "name": "SENSEX",
+      "displaySymbol": "SENSEX",
+      "sector": "india",
+      "sectorOrder": 8,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "nifty50",
+      "symbol": "^NSEI",
+      "name": "NIFTY 50",
+      "displaySymbol": "NIFTY50",
+      "sector": "india",
+      "sectorOrder": 8,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "ibov",
+      "symbol": "^BVSP",
+      "name": "Ibovespa (IBOV)",
+      "displaySymbol": "IBOV",
+      "sector": "sao-paulo",
+      "sectorOrder": 9,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "ibrx100",
+      "symbol": "BRAX11.SA",
+      "name": "IBrX 100",
+      "displaySymbol": "IBRX100",
+      "sector": "sao-paulo",
+      "sectorOrder": 9,
+      "order": 2,
+      "decimals": 2
+    },
+    {
+      "id": "ibrx50",
+      "symbol": "^IBX50",
+      "name": "IBrX 50",
+      "displaySymbol": "IBRX50",
+      "sector": "sao-paulo",
+      "sectorOrder": 9,
+      "order": 3,
+      "decimals": 2
+    },
+
+    {
+      "id": "nikkei",
+      "symbol": "^N225",
+      "name": "Nikkei 225",
+      "displaySymbol": "NIKKEI225",
+      "sector": "tokyo",
+      "sectorOrder": 10,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "topix",
+      "symbol": "1306.T",
+      "name": "TOPIX",
+      "displaySymbol": "TOPIX",
+      "sector": "tokyo",
+      "sectorOrder": 10,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "kospi",
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "displaySymbol": "KOSPI",
+      "sector": "seoul",
+      "sectorOrder": 11,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "kosdaq",
+      "symbol": "^KQ11",
+      "name": "KOSDAQ",
+      "displaySymbol": "KOSDAQ",
+      "sector": "seoul",
+      "sectorOrder": 11,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "sse",
+      "symbol": "000001.SS",
+      "name": "SSE Composite Index",
+      "displaySymbol": "SSE",
+      "sector": "shanghai",
+      "sectorOrder": 12,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "csi300",
+      "symbol": "000300.SS",
+      "name": "CSI 300",
+      "displaySymbol": "CSI300",
+      "sector": "shanghai",
+      "sectorOrder": 12,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "szse",
+      "symbol": "399001.SZ",
+      "name": "SZSE Component Index",
+      "displaySymbol": "SZSE",
+      "sector": "shenzhen",
+      "sectorOrder": 13,
+      "order": 1,
+      "decimals": 2
+    },
+
+    {
+      "id": "hsi",
+      "symbol": "^HSI",
+      "name": "Hang Seng Index (HSI / HK50)",
+      "displaySymbol": "HSI",
+      "sector": "hong-kong",
+      "sectorOrder": 14,
+      "order": 1,
+      "decimals": 2
+    },
+    {
+      "id": "asx200",
+      "symbol": "^AXJO",
+      "name": "S&P/ASX 200",
+      "displaySymbol": "ASX200",
+      "sector": "hong-kong",
+      "sectorOrder": 14,
+      "order": 2,
+      "decimals": 2
+    },
+
+    {
+      "id": "sti",
+      "symbol": "^STI",
+      "name": "Straits Times Index (STI)",
+      "displaySymbol": "STI",
+      "sector": "singapore",
+      "sectorOrder": 15,
+      "order": 1,
+      "decimals": 2
+    }
+  ]
+}
