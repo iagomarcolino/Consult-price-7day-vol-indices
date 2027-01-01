@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T11:52:16Z",
+  "generated_at_utc": "2027-01-01T19:30:52Z",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -9,16 +9,45 @@
     {
       "symbol": "^DJI",
       "name": "Dow Jones Industrial Average (DJIA)",
-      "price": null,
-      "close_d1": null,
-      "change_pts": null,
-      "change_pct": null,
-      "daily_7d": [],
-      "vol_annual": null,
-      "vol_semiannual": null,
-      "vol_quarterly": null,
-      "vol_monthly": null,
-      "vol_weekly": null
+      "price": 49520.78125,
+      "close_d1": 49962.511719,
+      "change_pts": -441.730469,
+      "change_pct": -0.00884124,
+      "daily_7d": [
+        {
+          "date": "2026-12-22",
+          "close": 49781.230469
+        },
+        {
+          "date": "2026-12-23",
+          "close": 50106.460938
+        },
+        {
+          "date": "2026-12-24",
+          "close": 50539.148438
+        },
+        {
+          "date": "2026-12-28",
+          "close": 50481.921875
+        },
+        {
+          "date": "2026-12-29",
+          "close": 50455.941406
+        },
+        {
+          "date": "2026-12-30",
+          "close": 49962.511719
+        },
+        {
+          "date": "2026-12-31",
+          "close": 49520.78125
+        }
+      ],
+      "vol_annual": 0.13421772,
+      "vol_semiannual": 0.1562672,
+      "vol_quarterly": 0.19164831,
+      "vol_monthly": 0.19000942,
+      "vol_weekly": 0.0813612
     },
     {
       "symbol": "^NYA",
@@ -601,11 +630,15 @@
     {
       "symbol": "^BSESN",
       "name": "SENSEX (India)",
-      "price": 82228.828125,
-      "close_d1": 82249.1875,
-      "change_pts": -20.359375,
-      "change_pct": -0.00024753,
+      "price": 82228.83,
+      "close_d1": 81546.421875,
+      "change_pts": 682.408125,
+      "change_pct": 0.00836834,
       "daily_7d": [
+        {
+          "date": "2026-12-22",
+          "close": 82831.5625
+        },
         {
           "date": "2026-12-23",
           "close": 82965.328125
@@ -629,26 +662,26 @@
         {
           "date": "2026-12-31",
           "close": 82249.1875
-        },
-        {
-          "date": "2027-01-01",
-          "close": 82154.546875
         }
       ],
-      "vol_annual": 0.12755135,
-      "vol_semiannual": 0.12961968,
-      "vol_quarterly": 0.15546765,
-      "vol_monthly": 0.09473666,
-      "vol_weekly": 0.11115537
+      "vol_annual": 0.12771851,
+      "vol_semiannual": 0.13017684,
+      "vol_quarterly": 0.15681142,
+      "vol_monthly": 0.09748109,
+      "vol_weekly": 0.13613575
     },
     {
       "symbol": "^NSEI",
       "name": "NIFTY 50 (India)",
       "price": 25275.5,
-      "close_d1": 25309.900391,
-      "change_pts": -34.400391,
-      "change_pct": -0.00135917,
+      "close_d1": 25078.650391,
+      "change_pts": 196.849609,
+      "change_pct": 0.00784929,
       "daily_7d": [
+        {
+          "date": "2026-12-22",
+          "close": 25465.199219
+        },
         {
           "date": "2026-12-23",
           "close": 25526.0
@@ -672,17 +705,13 @@
         {
           "date": "2026-12-31",
           "close": 25309.900391
-        },
-        {
-          "date": "2027-01-01",
-          "close": 25275.5
         }
       ],
-      "vol_annual": 0.12520227,
-      "vol_semiannual": 0.12688837,
-      "vol_quarterly": 0.15239623,
-      "vol_monthly": 0.09356574,
-      "vol_weekly": 0.11685445
+      "vol_annual": 0.12536455,
+      "vol_semiannual": 0.12742967,
+      "vol_quarterly": 0.15370812,
+      "vol_monthly": 0.09626782,
+      "vol_weekly": 0.14308751
     },
     {
       "symbol": "^BVSP",
